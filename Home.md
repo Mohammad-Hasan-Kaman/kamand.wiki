@@ -25,6 +25,6 @@ Kamand is an open-source **media downloader for Windows**. Paste a link to a vid
 
 ## Download
 
-Windows installer only, from the [Releases](https://github.com/Mohammad-Hasan-Kaman/youtube-downloader/releases) page. Each release publishes a SHA-256 checksum next to the installer.
+Windows installer only, from the [Releases](https://github.com/Mohammad-Hasan-Kaman/kamand/releases) page.
 
 Telegram channel: https://t.me/mohaka_programmer

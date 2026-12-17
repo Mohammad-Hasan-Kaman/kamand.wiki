@@ -2,7 +2,7 @@
 
 ## Install
 
-1. Download `Kamand-Setup-<version>.exe` from the [Releases](https://github.com/Mohammad-Hasan-Kaman/youtube-downloader/releases) page and run it. Releases are installer-only — there is no portable build.
+1. Download `Kamand-Setup-<version>.exe` from the [Releases](https://github.com/Mohammad-Hasan-Kaman/kamand/releases) page and run it. Releases are installer-only — there is no portable build.
 2. Windows 10/11, x64. The installer is per-user by default and includes an uninstaller.
 3. Builds are not code-signed yet, so Windows SmartScreen may show an "unknown publisher" warning on first run. That is expected; you can verify the SHA-256 checksum printed in the release notes.
 4. Everything needed is bundled (download engine, ffmpeg, aria2 and the routing cores). No separate downloads, no setup steps, no account.

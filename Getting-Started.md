@@ -1,5 +1,12 @@
 # Getting Started
 
+## System requirements
+
+- **Operating system:** Windows 10/11, 64-bit
+- **Processor:** dual-core, 2 GHz or faster
+- **Memory:** 4 GB RAM minimum, 8 GB recommended
+- **Disk space:** about 1 GB for installation, plus space for your downloads
+
 ## Install
 
 1. Download `Kamand-Setup-<version>.exe` from the [Releases](https://github.com/Mohammad-Hasan-Kaman/kamand/releases) page and run it. Releases are installer-only — there is no portable build.

@@ -14,7 +14,7 @@ You never configure anything. In the default automatic mode:
 4. Extraction tries the preferred route first and falls back to the other; a download refused with a geo-block error is retried once on the direct route.
 5. Psiphon is the last resort, never the default: when a platform refuses the normal exit, that platform alone is retried through a second Aether process chained into Psiphon. It is never the route for all traffic.
 
-Protocol order inside the internal route is fixed (MASQUE over HTTP/2, then HTTP/3, then WireGuard, then WireGuard over MASQUE), and an attempt only counts when real traffic verifiably flows. The identity the core needs is created automatically on first run, kept in the app data folder, and reused while it works. Credentials are never logged.
+Protocol order inside the internal route is fixed (MASQUE over HTTP/3 first, then gool — WireGuard over MASQUE — then WireGuard, with MASQUE over HTTP/2 as the last fallback), and an attempt only counts when real traffic verifiably flows. The identity the core needs is created automatically on first run, kept in the app data folder, and reused while it works. Credentials are never logged.
 
 ## The three connection modes (Settings)
 

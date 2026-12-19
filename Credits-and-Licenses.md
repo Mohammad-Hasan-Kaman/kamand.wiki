@@ -13,7 +13,6 @@ Kamand's own code is GPL-3.0. Every project, component and idea it builds on kee
 | [FFmpeg](https://ffmpeg.org) (GyanD/codexffmpeg essentials build) | GPL | Merging streams and audio conversion. |
 | [Aurora Store](https://github.com/whyorean/AuroraStore) device profiles (whyorean) | GPL-3.0 | Device profile data for the Google Play client, compiled in. |
 | [gplaydl](https://github.com/mitchfizz05/gplaydl) (mitchfizz05) | — | The Google Play client's wire protocol (checkin, auth, details, purchase, delivery) was implemented from the flow gplaydl documents; reimplemented independently, no code copied. |
-| [APKPure](https://apkpure.com) | — | Mirror the Google Play card downloads APK files from; the card says so. |
 | [Simple Icons](https://github.com/simple-icons/simple-icons) | CC0-1.0 | The six dedicated-platform glyphs. |
 | [Vazirmatn](https://github.com/rastikerdar/vazirmatn) | OFL-1.1 | Bundled interface font, unmodified. |
 | [Electron](https://www.electronjs.org/) / Chromium / Node.js | MIT / BSD-3-Clause | Application runtime. |

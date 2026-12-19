@@ -11,7 +11,7 @@
 | X | Video and image posts, profile media, quality selection, audio extraction |
 | Aparat | Watch links resolved through Aparat's own API, real quality ladder |
 | Spotify / Apple Music | Track matched to the same track on YouTube via public metadata, then downloaded from there (the preview says so) |
-| Google Play | App card with a Download APK action; the file comes from APKPure's mirror, latest version, one merged APK — not served by Google |
+| Google Play | App card with a Download APK action; the file comes from Google's own delivery, not from a mirror |
 | GitHub | Release links list their assets; each asset downloads as a file |
 | LinkedIn | Video and image posts, including signed-in media |
 | Facebook | Video posts and reels |
